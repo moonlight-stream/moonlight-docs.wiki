@@ -9,7 +9,7 @@ Supported distros:
 - Debian/Armbian 13 (Trixie)
 - Ubuntu 22.04 (Jammy)
 - Ubuntu 24.04 (Noble)
-- Ubuntu 26.04 (Noble)
+- Ubuntu 26.04 (Resolute)
 
 Other requirements:
 - 32-bit ARMv7 or 64-bit ARMv8 (armhf or aarch64)
